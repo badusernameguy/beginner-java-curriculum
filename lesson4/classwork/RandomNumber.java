@@ -1,4 +1,4 @@
-mport java.util.Random;
+import java.util.Random;
 
 public class RandomItem {
     public static void main(String[] args) {
