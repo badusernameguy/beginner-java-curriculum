@@ -8,4 +8,5 @@ public class Parameters {
         int area = length * width;
         return area;
     }
+    System.out.println(personalizedGreeting("Person"))
 }
